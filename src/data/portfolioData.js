@@ -1,11 +1,12 @@
 export const profile = {
-  name: "Your Name",
-  role: "Full-Stack Web Developer",
+  name: "Brent Joseph M. Pagcaliwagan",
+  role: "Junior Web Developer",
   tagline:
     "I build clean, fast web apps that make everyday school and business processes easier.",
-  email: "you@example.com",
-  github: "https://github.com/your-username",
-  linkedin: "https://linkedin.com/in/your-username",
+  email: "brentjosephpagcaliwagan14@gmail.com",
+  github: "https://github.com/noctbrent",
+  linkedin: "https://linkedin.com/in/your-username", //soon to be updated
+  credly: "https://www.credly.com/users/brentjosephpagcaliwagan/edit/badges/credly",
   resume: "/resume.pdf", // put resume.pdf inside /public
   photo: "/me.webp", // put me.webp inside /public (or set to "" to hide)
   formEndpoint: "https://formspree.io/f/your-form-id", // from formspree.io
@@ -19,18 +20,18 @@ export const about = [
 export const skills = {
   Languages: ["JavaScript", "Python", "PHP", "Java", "SQL"],
   "Frameworks & Libraries": ["React", "Node.js", "Laravel", "Tailwind CSS"],
-  "Tools & Platforms": ["Git/GitHub", "Figma", "Firebase", "Linux", "Docker"],
+  "Tools & Platforms": ["Git/GitHub", "Figma", "Firebase"],
 };
 
 export const projects = [
   {
-    title: "Capstone: Your Capstone Title",
+    title: "Capstone: UB-Sining: A Web-Based Streaming Platform and VR-Integrated Virtual Cinema Hallway for Student Creative Showcases",
     summary:
-      "A one- or two-sentence description of what it does and who it's for.",
-    role: "Lead Developer (team of 4)",
-    tags: ["React", "Node.js", "MySQL"],
+      "UB-SINING is a platform to stream, showcase, and archive student films and creative work, so every project our students make gets discovered and remembered.",
+    role: "Frontend Developer",
+    tags: ["React", "Node.js", "PostgreSQL", "Tailwind CSS", "blender", "Three.js"],
     image: "/projects/capstone.webp",
-    demo: "https://example.com",
+    demo: "https://ub-sining.vercel.app/",
     repo: "https://github.com/your-username/capstone",
   },
   {
@@ -64,12 +65,7 @@ export const timeline = [
       "Collaborated with the team using Git and weekly code reviews.",
     ],
   },
-  {
-    type: "Leadership",
-    title: "Officer — Your Org Name",
-    period: "2025 – Present",
-    points: ["Led the team's website redesign and event registration system."],
-  },
+  
   {
     type: "Certification",
     title: "Relevant Certification (e.g. Cisco, AWS, Google)",
