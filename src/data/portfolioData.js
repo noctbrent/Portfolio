@@ -8,7 +8,7 @@ export const profile = {
   linkedin: "https://linkedin.com/in/your-username", //soon to be updated
   credly: "https://www.credly.com/users/brentjosephpagcaliwagan/edit/badges/credly",
   resume: "/resume.pdf", // put resume.pdf inside /public
-  photo: "/me.webp", // put me.webp inside /public (or set to "" to hide)
+  photo: "/avatar.jpg", // put avatar.jpg inside /public (or set to "" to hide)
   formEndpoint: "https://formspree.io/f/your-form-id", // from formspree.io
 };
 
@@ -18,9 +18,9 @@ export const about = [
 ];
 
 export const skills = {
-  Languages: ["JavaScript", "Python", "PHP", "Java", "SQL"],
-  "Frameworks & Libraries": ["React", "Node.js", "Laravel", "Tailwind CSS"],
-  "Tools & Platforms": ["Git/GitHub", "Figma", "Firebase"],
+  Languages: ["JavaScript"],
+  "Frameworks & Libraries": ["React", "Node.js", "Tailwind CSS"],
+  "Tools & Platforms": ["Figma"],
 };
 
 export const projects = [
@@ -56,20 +56,12 @@ export const projects = [
 
 export const timeline = [
   {
-    type: "OJT",
-    title: "Web Developer Intern — Company Name",
-    period: "Jun – Aug 2026 (240 hrs)",
-    points: [
-      "Built X feature that did Y for Z users.",
-      "Fixed N bugs and improved page load time by about X%.",
-      "Collaborated with the team using Git and weekly code reviews.",
-    ],
-  },
-  
-  {
-    type: "Certification",
-    title: "Relevant Certification (e.g. Cisco, AWS, Google)",
+    type: "Badge",
+    title: "Introduction to Cybersecurity — Cisco",
     period: "2026",
+    image: "/certs/cisco-badge.png", // optional — remove this line to use the default icon
+    url: "https://www.credly.com/badges/YOUR-BADGE-ID/public_url",
     points: [],
   },
+  
 ];
